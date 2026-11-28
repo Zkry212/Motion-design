@@ -1,0 +1,440 @@
+{
+ "name": "elite-noel-lettre",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 20.5,
+ "bg": "#0c1240",
+ "bgCss": "#0c1240",
+ "glow": false,
+ "grain": false,
+ "script": [
+  "lettre.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -10,
+  "duck": true,
+  "sfx": [
+   {
+    "at": 0.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.17,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.2,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -19
+   },
+   {
+    "at": 0.24,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.31,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.38,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.45,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.52,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 0.59,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.6,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.67,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.74,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.81,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.88,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 1.95,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.02,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.09,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.16,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.23,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.3,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.37,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.44,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 2.51,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.8,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.87,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.94,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.01,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.08,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.15,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.9,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.97,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.04,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.11,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.18,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.25,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.32,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.39,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.46,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 5.63,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 5.68,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -21
+   },
+   {
+    "at": 6.28,
+    "src": "assets/sfx/pop-5.wav",
+    "gain": -18
+   },
+   {
+    "at": 6.4,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.47,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.54,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.61,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.68,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.75,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.82,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 6.99,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 7.04,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -21
+   },
+   {
+    "at": 7.64,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -18
+   },
+   {
+    "at": 7.8,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 7.87,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 7.94,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.01,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.08,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.15,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.22,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.29,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.36,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 8.495,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 8.545,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -21
+   },
+   {
+    "at": 9.145,
+    "src": "assets/sfx/pop-7.wav",
+    "gain": -18
+   },
+   {
+    "at": 10.9,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 10.97,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 11.04,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 11.11,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 11.18,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 12.5,
+    "src": "assets/sfx/thud.wav",
+    "gain": -12
+   },
+   {
+    "at": 12.6,
+    "src": "assets/sfx/pay-ok.wav",
+    "gain": -16
+   },
+   {
+    "at": 13.1,
+    "src": "assets/sfx/thud.wav",
+    "gain": -17
+   },
+   {
+    "at": 13.8,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -18
+   },
+   {
+    "at": 14.8,
+    "src": "assets/sfx/pop-9.wav",
+    "gain": -18
+   },
+   {
+    "at": 16.5,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -19
+   },
+   {
+    "at": 17.0,
+    "src": "assets/sfx/msg.wav",
+    "gain": -17
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "lettre",
+   "at": 0,
+   "dur": 20.5,
+   "duration": 20.5,
+   "t": {
+    "c1": 0.1,
+    "sage": 1.6,
+    "voudrais": 3.8,
+    "wish": [
+     4.9,
+     6.4,
+     7.8
+    ],
+    "trois": 9.6,
+    "quat": 10.9,
+    "offert": 12.5,
+    "price": 13.8,
+    "end": 16.5,
+    "joyeux": 17.6
+   },
+   "bg": [
+    [
+     0,
+     "#0c1240"
+    ],
+    [
+     3.4,
+     "#0c1240"
+    ],
+    [
+     4.2,
+     "#2347e0"
+    ],
+    [
+     20.5,
+     "#2347e0"
+    ]
+   ]
+  }
+ ]
+}

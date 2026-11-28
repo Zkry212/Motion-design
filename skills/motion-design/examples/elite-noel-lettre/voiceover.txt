@@ -1,0 +1,5 @@
+Cher Père Noël… <break time="0.4s" /> cette année, <break time="0.2s" /> j'ai été sage. <break time="0.5s" />
+Je voudrais… <break time="0.3s" /> le maillot du Real. <break time="0.3s" /> Celui du Barça. <break time="0.3s" /> Et celui de Paris. <break time="0.5s" />
+Trois maillots… <break time="0.3s" /> et le quatrième ? <break time="0.4s" /> Offert. <break time="0.5s" />
+Dix-neuf quatre-vingt-dix-neuf le maillot. <break time="0.5s" />
+Élite Maillot. <break time="0.3s" /> Joyeux Noël.
