@@ -7,7 +7,7 @@
  "bg": "#dfe4fb",
  "bgCss": "#dfe4fb",
  "glow": false,
- "grain": false,
+ "grain": true,
  "script": [
   "qonto.js"
  ],

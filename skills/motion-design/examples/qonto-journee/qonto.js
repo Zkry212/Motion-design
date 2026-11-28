@@ -71,6 +71,7 @@
       const wk = prog(t, T.end + .3, .4); tpIn.style.opacity = prog(t, .45, .2) * (1 - wk); word.style.opacity = wk; word.style.transform = `scale(${lerp(.7, 1, wk)})`; TP.style.background = t > T.end + .3 ? 'transparent' : INK; TP.style.boxShadow = t > T.end + .3 ? 'none' : '0 20px 50px rgba(0,0,0,.25)'; dot.style.opacity = .6 + .4 * Math.sin(t * 4); });
 
     // ---- the phone
+    const SHADOW = el(R, 'q-abs', { width: '520px', height: '90px', borderRadius: '50%', background: 'radial-gradient(closest-side, rgba(0,0,0,.28), rgba(0,0,0,0))', filter: 'blur(8px)', zIndex: 19 });
     const PH = el(R, 'q-phone', { left: '260px', top: '520px', zIndex: 20 }), SC = el(PH, 'q-screen');
     el(SC, 'q-abs', { left: '50%', top: '18px', width: '150px', height: '40px', marginLeft: '-75px', borderRadius: '20px', background: '#000', zIndex: 5 });
     el(SC, 'q-abs', { left: '32px', top: '88px', fontSize: '26px', color: '#8a90a8', fontWeight: 600 }, 'Compte pro');
@@ -115,6 +116,52 @@
       if (vis) { const x = lerp(660, 470, rt), y = lerp(1250, 1000, rt), sc = lerp(1, .12, rt); RC.style.left = x + 'px'; RC.style.top = y + 'px'; RC.style.transform = `rotate(${lerp(8, 0, rt)}deg) scale(${clamp(rk) * sc})`; }
       const fl = clamp(1 - Math.abs(t - snap) / .12); FLASH.style.display = fl > 0 ? '' : 'none'; Object.assign(FLASH.style, { left: '630px', top: '1220px', width: '360px', height: '460px', opacity: fl }); WH.style.opacity = fl * .35; WH.style.display = fl > 0 ? '' : 'none'; });
 
+    // ===== extra polish layer =====
+    const HRS = [T.h11, T.h14, T.h18];
+    const PBK = el(PH, 'q-abs', { inset: '16px', borderRadius: '66px', background: 'linear-gradient(160deg, #2c2c30, #0b0b0d)', transform: 'scaleX(-1)', display: 'none' }, `<img src="${LOGO}" style="position:absolute;left:50%;top:50%;width:220px;transform:translate(-50%,-50%);filter:brightness(0) invert(1);opacity:.85"><div style="position:absolute;left:40px;top:40px;width:150px;height:150px;border-radius:40px;background:#151517;box-shadow:inset 0 0 0 3px #2c2c30"></div>`);
+    // ruler under the time pill (09h → 18h)
+    const RUL = el(R, 'q-abs', { left: '0', top: '400px', width: '1080px', height: '70px', zIndex: 49, overflow: 'hidden', maskImage: 'linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent)', webkitMaskImage: 'linear-gradient(90deg, transparent, #000 25%, #000 75%, transparent)' });
+    const RIN = el(RUL, 'q-abs', { left: '0', top: '0', width: '4000px', height: '70px' });
+    for (let m = 0; m <= 10 * 4; m++) { const hh = 8 + m / 4, major = m % 4 === 0; el(RIN, 'q-abs', { left: (m * 60) + 'px', top: major ? '0' : '10px', width: '3px', height: major ? '34px' : '18px', borderRadius: '2px', background: 'currentColor', opacity: major ? .7 : .35 }); if (major) el(RIN, 'q-abs', { left: (m * 60 - 30) + 'px', width: '60px', textAlign: 'center', top: '40px', fontSize: '22px', fontWeight: 600 }, hh + 'h'); }
+    // paper-plane trail, contactless waves, scan bar, big check, sparkles
+    const SV = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); SV.setAttribute('viewBox', '0 0 1080 1920'); Object.assign(SV.style, { position: 'absolute', inset: '0', width: '1080px', height: '1920px', zIndex: 39, pointerEvents: 'none' }); R.appendChild(SV);
+    SV.innerHTML = `<path id="pl" d="M470 940 C 650 820, 820 1000, 1150 660" fill="none" stroke="${INK}" stroke-width="4" stroke-dasharray="10 12" pathLength="1000"/>
+      ${[0, 1, 2].map(i => `<path class="wv" d="M ${880 + i * 40} ${1190 - i * 30} q 40 60 0 120" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`).join('')}
+      <g id="bc"><circle cx="540" cy="1010" r="150" fill="none" stroke="${GREEN}" stroke-width="14" pathLength="1000" stroke-dasharray="1000" transform="rotate(-90 540 1010)"/><path d="M470 1012 l48 48 l96 -100" fill="none" stroke="${GREEN}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100"/></g>`;
+    const PL = SV.querySelector('#pl'), WV = [...SV.querySelectorAll('.wv')], BC = SV.querySelector('#bc'), BCc = BC.querySelector('circle'), BCp = BC.querySelector('path');
+    const BCBG = el(R, 'q-abs', { left: '370px', top: '840px', width: '340px', height: '340px', borderRadius: '50%', background: 'rgba(255,255,255,.92)', zIndex: 38, boxShadow: '0 20px 60px rgba(0,0,0,.3)' });
+    const SCAN = el(R, 'q-abs', { height: '10px', borderRadius: '5px', background: 'linear-gradient(90deg, transparent, rgba(31,157,85,.9), transparent)', boxShadow: '0 0 24px rgba(31,157,85,.8)', zIndex: 33 });
+    const AMT = el(R, 'q-abs', { zIndex: 41, padding: '14px 26px', borderRadius: '18px', background: GREEN, color: '#fff', fontSize: '40px', fontWeight: 800, whiteSpace: 'nowrap' }, '+1 200 €');
+    const SPK = Array.from({ length: 12 }, () => el(R, 'q-abs', { width: '12px', height: '12px', margin: '-6px', borderRadius: '50%', background: GREEN, zIndex: 41 }));
+    const CTA = el(R, 'q-abs', { left: '80px', top: '1240px', padding: '26px 44px', borderRadius: '18px', background: '#fff', color: INK, fontSize: '40px', fontWeight: 600, zIndex: 52, whiteSpace: 'nowrap' }, 'Ouvrir un compte');
+    const LSH = el(TP, 'q-abs', { top: '-30%', bottom: '-30%', width: '28%', background: 'linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent)', filter: 'blur(6px)', zIndex: 3 });
+    F.push(t => {
+      // phone: full 3D turn on every hour change + shadow that follows the sun
+      const spin = HRS.reduce((acc, hh) => acc + 360 * io(prog(t, hh - .35, .7)), 0); if (t < T.end) PH.style.transform += ` rotateY(${spin}deg)`; const ang = ((spin % 360) + 360) % 360, back = ang > 90 && ang < 270; SC.style.visibility = back ? 'hidden' : 'visible'; PBK.style.display = back ? '' : 'none';
+      const p = kfo(t, [[0, { k: .08 }], [T.h9, { k: .12 }], [T.h11, { k: .32 }], [T.h14, { k: .55 }], [T.h18, { k: .86 }], [D, { k: .92 }]]).k, ph = PH.style.display !== 'none';
+      SHADOW.style.display = ph ? '' : 'none'; SHADOW.style.left = (280 - (p - .5) * 220) + 'px'; SHADOW.style.top = '1585px'; SHADOW.style.opacity = (+PH.style.opacity) * (1 - prog(t, T.h18 - .2, .6) * .6); SHADOW.style.transform = `scaleX(${1 + Math.abs(p - .5) * .5}) skewX(${(p - .5) * -40}deg)`;
+      // time pill bump + ruler
+      const bump = HRS.reduce((m, hh) => Math.max(m, clamp(1 - Math.abs(t - hh + .1) / .25)), 0); TP.style.transform = `scale(${1 + bump * .08})`;
+      const hr = kfo(t, [[0, { v: 9 }], [T.h11 - .3, { v: 9 }], [T.h11 + .3, { v: 11 }], [T.h14 - .3, { v: 11 }], [T.h14 + .3, { v: 14 }], [T.h18 - .3, { v: 14 }], [T.h18 + .3, { v: 18 }]]).v;
+      RIN.style.transform = `translateX(${540 - (hr - 8) * 4 * 60}px)`; RUL.style.color = prog(t, T.h18 - .2, .6) > .5 ? '#fff' : INK; RUL.style.opacity = Math.min(prog(t, .6, .4), 1 - prog(t, T.end - .2, .3)); RUL.style.display = +RUL.style.opacity > 0 ? '' : 'none';
+      // paper-plane trail
+      const pk = prog(t, T.facture + .7, .8, io); PL.setAttribute('stroke-dashoffset', 1000 - pk * 1000); PL.style.opacity = pk > 0 ? 1 - prog(t, T.facture + 1.4, .4) : 0;
+      // amount flies into the balance + sparkles
+      const ak = prog(t, T.paie + .35, .6, io); AMT.style.display = ak > 0 && ak < 1 ? '' : 'none'; AMT.style.left = lerp(700, 330, ak) + 'px'; AMT.style.top = lerp(620, 650, ak) - Math.sin(ak * Math.PI) * 120 + 'px'; AMT.style.transform = `scale(${lerp(1, .6, ak)})`; AMT.style.opacity = 1 - prog(t, T.paie + .85, .1);
+      SPK.forEach((sp, i) => { const k = clamp((t - T.paie - .95) / .8), a = i / 12 * Math.PI * 2, r = 40 + k * 140; sp.style.display = k > 0 && k < 1 ? '' : 'none'; sp.style.left = 470 + Math.cos(a) * r * 1.6 + 'px'; sp.style.top = 660 + Math.sin(a) * r * .6 + 'px'; sp.style.opacity = Math.sin(k * Math.PI); });
+      // contactless waves card → terminal
+      WV.forEach((w, i) => { const k = clamp((t - T.dej - .1 - i * .12) / .5); w.style.opacity = k > 0 && k < 1 ? Math.sin(k * Math.PI) : 0; w.setAttribute('transform', `translate(${k * 30} ${k * 60})`); });
+      // receipt scan bar
+      const sk = prog(t, T.recu + .25, .4, io); const rcL = parseFloat(RC.style.left || 0), rcT = parseFloat(RC.style.top || 0); SCAN.style.display = sk > 0 && sk < 1 && RC.style.display !== 'none' ? '' : 'none'; Object.assign(SCAN.style, { left: (rcL - 20) + 'px', width: '340px', top: (rcT + sk * 380) + 'px' });
+      // 18h big check draws itself over the phone
+      const ck2 = prog(t, T.tout + .9, .6, io), co2 = prog(t, T.tout + 1.9, .35); const bv = ck2 > 0 && co2 < 1; BC.style.display = bv ? '' : 'none'; BCBG.style.display = bv ? '' : 'none'; BCBG.style.transform = `scale(${E.back(clamp(ck2 * 2)) * (1 - co2)})`; BC.style.opacity = 1 - co2;
+      BCc.setAttribute('stroke-dashoffset', 1000 - ck2 * 1000); BCp.setAttribute('stroke-dashoffset', 100 - prog(t, T.tout + 1.3, .35, io) * 100);
+      // camera: small pushes on each beat
+      const push = Math.max(...[T.facture, T.paie, T.dej, T.recu + .5, T.tout].map(b => Math.sin(clamp((t - b) / 1.2) * Math.PI) * .035)); R.style.transform = t < T.end ? `scale(${1 + push})` : ''; R.style.transformOrigin = '50% 55%';
+      // end: light sweep on the logo pill + CTA
+      LSH.style.left = lerp(-40, 130, prog(t, T.end + .9, .9, io)) + '%'; LSH.style.display = t > T.end + .8 ? '' : 'none';
+      const uk = prog(t, T.tag + 1.4, .45, bk); CTA.style.display = uk > 0 ? '' : 'none'; CTA.style.transform = `scale(${uk})`; CTA.style.transformOrigin = '0 50%';
+    });
     const CAPS = [cap(['Ta', 'facture', '_part.'], 1640, 96, T.facture, T.h11, INK), cap(['Ton', 'client', '_paie.'], 1640, 96, T.paie, T.h14, INK),
       cap(['Tu', 'paies', 'le', '_déjeuner…'], 1640, 84, T.dej, T.recu, INK), cap(['le', 'reçu', 'se', 'range', '_tout', '_seul.'], 1640, 76, T.recu, T.h18, INK),
       cap(['Tout', 'est', 'à', '*jour.'], 1640, 104, [T.tout, T.tout + .15, T.tout + .3, T.tout + .45], T.end, '#fff'),
