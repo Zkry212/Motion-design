@@ -1,0 +1,5 @@
+9h. <break time="0.3s" /> Ta facture part. <break time="0.5s" />
+11h. <break time="0.3s" /> Ton client paie. <break time="0.5s" />
+14h. <break time="0.3s" /> Tu paies le déjeuner… <break time="0.3s" /> le reçu se range tout seul. <break time="0.5s" />
+18h. <break time="0.3s" /> Tout est à jour. <break time="0.6s" />
+Qonto. <break time="0.3s" /> Le compte pro qui suit ton rythme.

@@ -1,0 +1,204 @@
+{
+ "name": "qonto-journee",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 17.0,
+ "bg": "#dfe4fb",
+ "bgCss": "#dfe4fb",
+ "glow": false,
+ "grain": false,
+ "script": [
+  "qonto.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -9,
+  "duck": true,
+  "sfx": [
+   {
+    "at": 0.2,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -18
+   },
+   {
+    "at": 0.5,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -19
+   },
+   {
+    "at": 1.3,
+    "src": "assets/sfx/tap.wav",
+    "gain": -14
+   },
+   {
+    "at": 1.6,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -18
+   },
+   {
+    "at": 2.4,
+    "src": "assets/sfx/key.wav",
+    "gain": -18
+   },
+   {
+    "at": 2.5,
+    "src": "assets/sfx/key.wav",
+    "gain": -19
+   },
+   {
+    "at": 3.2,
+    "src": "assets/sfx/msg.wav",
+    "gain": -16
+   },
+   {
+    "at": 3.5,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.6,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.7,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.8,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 3.9,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.0,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.2,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.3,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.4,
+    "src": "assets/sfx/key.wav",
+    "gain": -24
+   },
+   {
+    "at": 4.6,
+    "src": "assets/sfx/key.wav",
+    "gain": -18
+   },
+   {
+    "at": 4.7,
+    "src": "assets/sfx/key.wav",
+    "gain": -19
+   },
+   {
+    "at": 5.2,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -19
+   },
+   {
+    "at": 5.7,
+    "src": "assets/sfx/blip.wav",
+    "gain": -15
+   },
+   {
+    "at": 6.9,
+    "src": "assets/sfx/pop-5.wav",
+    "gain": -18
+   },
+   {
+    "at": 7.5,
+    "src": "assets/sfx/tap.wav",
+    "gain": -13
+   },
+   {
+    "at": 8.1,
+    "src": "assets/sfx/pop-7.wav",
+    "gain": -18
+   },
+   {
+    "at": 9.0,
+    "src": "assets/sfx/key.wav",
+    "gain": -18
+   },
+   {
+    "at": 9.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -19
+   },
+   {
+    "at": 10.0,
+    "src": "assets/sfx/pop-2.wav",
+    "gain": -18
+   },
+   {
+    "at": 10.15,
+    "src": "assets/sfx/pop-3.wav",
+    "gain": -18
+   },
+   {
+    "at": 10.3,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -18
+   },
+   {
+    "at": 10.5,
+    "src": "assets/sfx/pay-ok.wav",
+    "gain": -16
+   },
+   {
+    "at": 11.8,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -19
+   },
+   {
+    "at": 12.3,
+    "src": "assets/sfx/thud.wav",
+    "gain": -16
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "qonto",
+   "at": 0,
+   "dur": 17.0,
+   "duration": 17.0,
+   "t": {
+    "h9": 0.2,
+    "facture": 0.9,
+    "h11": 2.6,
+    "paie": 3.2,
+    "h14": 4.8,
+    "dej": 5.4,
+    "recu": 6.9,
+    "h18": 9.2,
+    "tout": 9.8,
+    "end": 11.8,
+    "tag": 12.8
+   }
+  }
+ ]
+}
