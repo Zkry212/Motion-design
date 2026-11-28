@@ -19,177 +19,157 @@
   "duck": true,
   "sfx": [
    {
-    "at": 0.3,
-    "src": "assets/sfx/whoosh-short.wav",
+    "at": 0.2,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -19
+   },
+   {
+    "at": 0.7,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -19
+   },
+   {
+    "at": 1.86,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -19
+   },
+   {
+    "at": 3.77,
+    "src": "assets/sfx/pop-1.wav",
     "gain": -20
    },
    {
-    "at": 0.85,
-    "src": "assets/sfx/pop-4.wav",
-    "gain": -18
-   },
-   {
-    "at": 2.2,
-    "src": "assets/sfx/whoosh-med.wav",
-    "gain": -19
-   },
-   {
-    "at": 3.98,
-    "src": "assets/sfx/pop-1.wav",
-    "gain": -23
-   },
-   {
-    "at": 4.04,
+    "at": 4.71,
     "src": "assets/sfx/pop-2.wav",
-    "gain": -23
+    "gain": -20
    },
    {
-    "at": 4.1,
+    "at": 5.85,
     "src": "assets/sfx/pop-3.wav",
-    "gain": -23
+    "gain": -20
    },
    {
-    "at": 4.16,
+    "at": 6.86,
     "src": "assets/sfx/pop-4.wav",
-    "gain": -23
+    "gain": -20
    },
    {
-    "at": 4.22,
+    "at": 7.76,
     "src": "assets/sfx/pop-5.wav",
-    "gain": -23
+    "gain": -20
    },
    {
-    "at": 4.28,
+    "at": 8.58,
     "src": "assets/sfx/pop-6.wav",
-    "gain": -23
+    "gain": -20
    },
    {
-    "at": 5.16,
-    "src": "assets/sfx/blip.wav",
-    "gain": -21
-   },
-   {
-    "at": 6.2,
-    "src": "assets/sfx/blip.wav",
-    "gain": -21
-   },
-   {
-    "at": 7.2,
-    "src": "assets/sfx/blip.wav",
-    "gain": -21
-   },
-   {
-    "at": 8.06,
-    "src": "assets/sfx/blip.wav",
-    "gain": -21
-   },
-   {
-    "at": 8.94,
-    "src": "assets/sfx/blip.wav",
-    "gain": -21
-   },
-   {
-    "at": 10.15,
+    "at": 9.82,
     "src": "assets/sfx/whoosh-med.wav",
     "gain": -19
    },
    {
-    "at": 11.56,
+    "at": 11.04,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 11.838,
+    "at": 11.316,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 12.115,
+    "at": 11.592,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 12.393,
+    "at": 11.869,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 12.67,
+    "at": 12.145,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 12.948,
+    "at": 12.421,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 13.225,
+    "at": 12.697,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 13.503,
+    "at": 12.974,
     "src": "assets/sfx/key.wav",
     "gain": -21
    },
    {
-    "at": 14.03,
+    "at": 13.65,
     "src": "assets/sfx/pop-5.wav",
     "gain": -18
    },
    {
-    "at": 14.23,
+    "at": 13.75,
     "src": "assets/sfx/pop-6.wav",
     "gain": -18
    },
    {
-    "at": 14.43,
+    "at": 13.85,
     "src": "assets/sfx/pop-7.wav",
     "gain": -18
    },
    {
-    "at": 15.56,
+    "at": 14.9,
     "src": "assets/sfx/whoosh-short.wav",
     "gain": -19
    },
    {
-    "at": 16.06,
+    "at": 15.75,
     "src": "assets/sfx/thud.wav",
     "gain": -20
    },
    {
-    "at": 16.21,
+    "at": 15.9,
     "src": "assets/sfx/thud.wav",
     "gain": -20
    },
    {
-    "at": 16.36,
+    "at": 16.05,
     "src": "assets/sfx/thud.wav",
     "gain": -20
    },
    {
-    "at": 17.31,
+    "at": 16.94,
     "src": "assets/sfx/thud.wav",
     "gain": -16
    },
    {
-    "at": 17.41,
+    "at": 17.04,
     "src": "assets/sfx/pay-ok.wav",
     "gain": -17
    },
    {
-    "at": 19.09,
-    "src": "assets/sfx/pop-9.wav",
-    "gain": -17
-   },
-   {
-    "at": 22.0,
+    "at": 19.15,
     "src": "assets/sfx/whoosh-short.wav",
     "gain": -19
    },
    {
+    "at": 19.85,
+    "src": "assets/sfx/pop-9.wav",
+    "gain": -18
+   },
+   {
     "at": 22.2,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -19
+   },
+   {
+    "at": 22.7,
     "src": "assets/sfx/logo-sting.wav",
     "gain": -18
    }
@@ -203,25 +183,25 @@
    "duration": 27.0,
    "t": {
     "c1": 0.09,
-    "premier": 0.85,
-    "veste": 2.2,
+    "premier": 0.7,
+    "veste": 1.86,
     "colors": [
-     4.13,
-     5.16,
-     6.2,
-     7.2,
-     8.06,
-     8.94
+     3.77,
+     4.71,
+     5.85,
+     6.86,
+     7.76,
+     8.58
     ],
-    "six": 10.15,
-    "hesit": 11.56,
-    "pick": 13.88,
-    "trois": 15.56,
-    "offerte": 16.71,
-    "price": 19.09,
-    "end": 22.0,
-    "foot": 23.2,
-    "prix": 24.16
+    "six": 9.82,
+    "hesit": 11.04,
+    "pick": 13.35,
+    "trois": 15.2,
+    "offerte": 16.34,
+    "price": 18.65,
+    "end": 22.2,
+    "foot": 23.35,
+    "prix": 24.37
    },
    "bg": [
     [
@@ -229,27 +209,27 @@
      "#0a0d1f"
     ],
     [
-     2.1,
+     1.8,
      "#0a0d1f"
     ],
     [
-     2.8,
+     2.5,
      "#2347e0"
     ],
     [
-     10.1,
+     9.8,
      "#2347e0"
     ],
     [
-     10.8,
+     10.5,
      "#e9ecfa"
     ],
     [
-     19.0,
+     18.6,
      "#e9ecfa"
     ],
     [
-     19.6,
+     19.2,
      "#2347e0"
     ],
     [

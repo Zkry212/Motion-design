@@ -68,7 +68,7 @@
     F.push(t => { const g = kfo(t, AK); place(A, g);
       const wk = prog(t, T.veste, .6, io); A.style.background = mix('#141831', '#ffffff', wk); A.style.boxShadow = `0 30px 80px rgba(0,0,40,${.45 - wk * .15}), inset 0 0 0 1.5px rgba(255,255,255,${.18 * (1 - wk)})`;
       // typing inside the anchor
-      const q1 = "Tu l'as remarquée", n1 = Math.floor(clamp((t - T.c1 - .15) / .045, 0, q1.length)); aT1.textContent = q1.slice(0, n1);
+      const q1 = "Tu l'as remarquée", n1 = Math.floor(clamp((t - T.c1 - .1) / .032, 0, q1.length)); aT1.textContent = q1.slice(0, n1);
       const t2 = prog(t, T.premier, .35, oq); aT2.style.opacity = t2; aT2.style.transform = `translateY(${(1 - t2) * 20}px)`; aT2.querySelector('i').style.transform = `scaleX(${prog(t, T.premier + .25, .4, oq)})`;
       const tOut = prog(t, T.veste, .3); [aT1, aT2, ...aUI].forEach(x => { x.style.filter = tOut > 0 ? `blur(${tOut * 14}px)` : 'none'; x.style.opacity = (x === aT2 ? t2 : 1) * (1 - tOut); });
       aUI.forEach((u, i) => { u.style.transform = `scaleX(${prog(t, T.premier + .4 + i * .1, .4, oq)})`; u.style.transformOrigin = '0 50%'; });
