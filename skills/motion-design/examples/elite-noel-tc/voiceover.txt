@@ -1,0 +1,6 @@
+Cette année… <break time="0.4s" /> offre-lui son maillot. <break time="0.5s" />
+Le Real. <break time="0.15s" /> Le Barça. <break time="0.15s" /> Paris. <break time="0.15s" /> City. <break time="0.15s" /> Arsenal. <break time="0.15s" /> Milan. <break time="0.5s" />
+Tout le foot, <break time="0.2s" /> sous le sapin. <break time="0.5s" />
+Et pour Noël… <break time="0.4s" /> trois achetés, <break time="0.3s" /> le quatrième offert. <break time="0.5s" />
+Dix-neuf quatre-vingt-dix-neuf le maillot. <break time="0.5s" />
+Élite Maillot. <break time="0.3s" /> Joyeux Noël.

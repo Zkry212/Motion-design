@@ -27,11 +27,11 @@ A spec (`spec.json`) describes the scenes on a timeline; the engine renders it f
 
 ## House style (this user's brief, applies to every new video)
 
-Every new video starts from the reference videos the user sent at the start (zensu.visuals ChatGPT / Claude promos,
+**Default style for EVERY video, without exception: Trois Coups** (unless the user explicitly names another style). Every new video starts from the reference videos the user sent at the start (zensu.visuals ChatGPT / Claude promos,
 Trois Coups iPhone ad and the others): app UI fragments as thick 3D slabs on a dark stage with big blurred glow
 "flames", Liquid Glass (`examples/meuda-smsa/liquidglass.js`), a cursor that taps, shared-element transitions (the
 tapped thing becomes the next screen), elements building in one by one, a Dynamic Island, a logo end card.
-A theme the user asks for ("GTA 6", "Noël", ...) changes the palette, the props and the copy, never this language.
+A theme the user asks for ("GTA 6", "Noël", ...) changes the copy and a few props (snow, a star), never this language nor the blue / lavender Trois Coups look.
 Validated on `examples/meuda-smsa` (the reference build). The user's rules:
 - the camera holds one 3D angle; no side-to-side swinging; moves are slow push-ins and vertical detail shots;
 - nothing pulses or bounces with the music;
