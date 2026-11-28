@@ -37,6 +37,12 @@ Validated on `examples/meuda-smsa` (the reference build). The user's rules:
 - nothing pulses or bounces with the music;
 - no sound effects unless asked; real brand logos (Simple Icons, the client's own files), never redrawn;
 - 20 s by default for 9:16; light motion blur at most; no flashy cuts.
+- **Never a cut.** One anchor element stays on screen and changes role: a phone screen becomes a dark card, the card
+  types a sentence, its content becomes a photo, it empties, takes new UI, tilts into a laptop screen… Transitions are
+  shape morphs: a dot travels into a photo, stretches into a capsule, the capsule grows until it fills the screen and
+  becomes the next background. Text types inside the cards (caret, key word underlined). Small props (an orb, a cube)
+  stay parked in the corners across beats; the background never switches abruptly (studied on the Trois Coups
+  "Rien n'a été filmé" video).
 
 ## Scene types (`scenes[]`, all take `at` and `dur` in seconds)
 
