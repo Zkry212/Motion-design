@@ -1,0 +1,5 @@
+Encaisse. <break time="1.2s" />
+Facture. <break time="1.4s" />
+Paie partout. <break time="1.6s" />
+Pilote tout. <break time="1.5s" />
+Qonto. <break time="0.3s" /> La banque pro qui connecte tous vos chiffres.
