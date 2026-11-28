@@ -100,7 +100,7 @@
       // the step-4 card turns into the price capsule, then fills the screen
       const pg = kfo(t, [[T.price, { x: NX(3) - 90, y: NY - 250, w: 180, h: 180, r: 26 }], [T.price + .6, { x: 190, y: 760, w: 700, h: 220, r: 110 }, bk], [T.end, { x: 190, y: 760, w: 700, h: 220, r: 110 }], [T.end + .6, { x: -300, y: -300, w: 1680, h: 2520, r: 0 }]]);
       PRICE.style.display = t > T.price ? 'grid' : 'none'; Object.assign(PRICE.style, { left: pg.x + 'px', top: pg.y + 'px', width: pg.w + 'px', height: pg.h + 'px', borderRadius: pg.r + 'px' }); prT.style.opacity = prog(t, T.price + .4, .3) * (1 - prog(t, T.end, .2));
-      const tk = prog(t, T.price + 1.1, .4, bk), to = prog(t, T.end, .25); TOT.style.display = tk > 0 && to < 1 ? 'grid' : 'none'; TOT.style.transform = `scale(${tk})`; TOT.style.opacity = 1 - to;
+      const tk = prog(t, T.price + 1.1, .4, bk), to = prog(t, T.end, .25); TOT.style.display = tk > 0 && to < 1 ? 'flex' : 'none'; TOT.style.alignItems = 'center'; TOT.style.justifyContent = 'center'; TOT.style.transform = `scale(${tk})`; TOT.style.opacity = 1 - to;
       const lk = prog(t, T.end + .5, .9, io); LG.style.display = t > T.end + .5 ? '' : 'none'; LG.style.clipPath = `inset(0 ${(1 - lk) * 100}% 0 0)`;
       const uk = prog(t, T.joyeux + .9, .45, bk); URL.style.display = uk > 0 ? '' : 'none'; URL.style.transform = `translateX(-50%) scale(${uk})`;
       SNOW.forEach((f, i) => { f.style.left = (f._x + Math.sin(t * .8 + i) * 25) + 'px'; f.style.top = (((f._y + t * f._v) % 1960) - 20) + 'px'; f.style.opacity = .45; }); });
