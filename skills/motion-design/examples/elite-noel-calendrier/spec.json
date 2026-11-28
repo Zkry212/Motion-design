@@ -1,0 +1,222 @@
+{
+ "name": "elite-noel-calendrier",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 21.0,
+ "bg": "#0a0d1f",
+ "bgCss": "#0a0d1f",
+ "glow": false,
+ "grain": false,
+ "script": [
+  "cal.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -10,
+  "duck": true,
+  "sfx": [
+   {
+    "at": 0.15,
+    "src": "assets/sfx/pop-5.wav",
+    "gain": -17
+   },
+   {
+    "at": 1.4,
+    "src": "assets/sfx/pop-1.wav",
+    "gain": -23
+   },
+   {
+    "at": 1.52,
+    "src": "assets/sfx/pop-2.wav",
+    "gain": -23
+   },
+   {
+    "at": 1.64,
+    "src": "assets/sfx/pop-3.wav",
+    "gain": -23
+   },
+   {
+    "at": 1.76,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -23
+   },
+   {
+    "at": 1.88,
+    "src": "assets/sfx/pop-5.wav",
+    "gain": -23
+   },
+   {
+    "at": 2.0,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -23
+   },
+   {
+    "at": 2.12,
+    "src": "assets/sfx/pop-7.wav",
+    "gain": -23
+   },
+   {
+    "at": 2.24,
+    "src": "assets/sfx/pop-8.wav",
+    "gain": -23
+   },
+   {
+    "at": 2.36,
+    "src": "assets/sfx/pop-9.wav",
+    "gain": -23
+   },
+   {
+    "at": 2.48,
+    "src": "assets/sfx/pop-1.wav",
+    "gain": -23
+   },
+   {
+    "at": 3.2,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -18
+   },
+   {
+    "at": 4.2,
+    "src": "assets/sfx/tap.wav",
+    "gain": -15
+   },
+   {
+    "at": 5.9,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -20
+   },
+   {
+    "at": 6.35,
+    "src": "assets/sfx/tap.wav",
+    "gain": -16
+   },
+   {
+    "at": 6.7,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -20
+   },
+   {
+    "at": 7.15,
+    "src": "assets/sfx/tap.wav",
+    "gain": -16
+   },
+   {
+    "at": 7.4,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -20
+   },
+   {
+    "at": 7.85,
+    "src": "assets/sfx/tap.wav",
+    "gain": -16
+   },
+   {
+    "at": 8.4,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -19
+   },
+   {
+    "at": 9.1,
+    "src": "assets/sfx/msg.wav",
+    "gain": -17
+   },
+   {
+    "at": 10.5,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -19
+   },
+   {
+    "at": 11.55,
+    "src": "assets/sfx/thud.wav",
+    "gain": -19
+   },
+   {
+    "at": 11.8,
+    "src": "assets/sfx/thud.wav",
+    "gain": -19
+   },
+   {
+    "at": 12.05,
+    "src": "assets/sfx/thud.wav",
+    "gain": -19
+   },
+   {
+    "at": 12.45,
+    "src": "assets/sfx/thud.wav",
+    "gain": -16
+   },
+   {
+    "at": 12.6,
+    "src": "assets/sfx/pay-ok.wav",
+    "gain": -16
+   },
+   {
+    "at": 14.2,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -18
+   },
+   {
+    "at": 15.3,
+    "src": "assets/sfx/pop-9.wav",
+    "gain": -18
+   },
+   {
+    "at": 16.9,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -19
+   },
+   {
+    "at": 17.4,
+    "src": "assets/sfx/msg.wav",
+    "gain": -17
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cal",
+   "at": 0,
+   "dur": 21.0,
+   "duration": 21.0,
+   "t": {
+    "c1": 0.1,
+    "plus": 1.3,
+    "cas": 3.2,
+    "maillot": 4.2,
+    "clubs": [
+     5.5,
+     6.3,
+     7.1,
+     7.8
+    ],
+    "noel": 8.6,
+    "trois": 10.7,
+    "offert": 12.1,
+    "price": 14.2,
+    "end": 16.9,
+    "joyeux": 18.0
+   },
+   "bg": [
+    [
+     0,
+     "#0c1240"
+    ],
+    [
+     1.4,
+     "#0c1240"
+    ],
+    [
+     2.4,
+     "#2347e0"
+    ],
+    [
+     21,
+     "#2347e0"
+    ]
+   ]
+  }
+ ]
+}

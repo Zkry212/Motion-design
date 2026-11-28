@@ -1,0 +1,7 @@
+Le calendrier… <break time="0.4s" /> le plus foot de l'année. <break time="0.5s" />
+Chaque case… <break time="0.3s" /> un maillot. <break time="0.5s" />
+Le Real. <break time="0.15s" /> Le Barça. <break time="0.15s" /> Paris. <break time="0.15s" /> City. <break time="0.5s" />
+Et la case de Noël ? <break time="0.6s" />
+Trois achetés… <break time="0.3s" /> le quatrième offert. <break time="0.5s" />
+Dix-neuf quatre-vingt-dix-neuf le maillot. <break time="0.5s" />
+Élite Maillot. <break time="0.3s" /> Joyeux Noël.
