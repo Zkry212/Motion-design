@@ -1,0 +1,6 @@
+Noël approche. <break time="0.5s" />
+Choisis. <break time="0.4s" /> Real, <break time="0.15s" /> Barça, <break time="0.15s" /> Paris. <break time="0.5s" />
+Ajoute. <break time="0.4s" /> Trois maillots… <break time="0.5s" />
+Le quatrième ? <break time="0.4s" /> Offert. <break time="0.6s" />
+Dix-neuf quatre-vingt-dix-neuf le maillot. <break time="0.5s" />
+Élite Maillot. <break time="0.3s" /> Joyeux Noël.

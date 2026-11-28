@@ -1,0 +1,202 @@
+{
+ "name": "elite-noel-revo",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 17.0,
+ "bg": "#04030c",
+ "bgCss": "#04030c",
+ "glow": false,
+ "grain": true,
+ "script": [
+  "revo.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -10,
+  "duck": true,
+  "sfx": [
+   {
+    "at": 0.05,
+    "src": "assets/sfx/whoosh-long.wav",
+    "gain": -18
+   },
+   {
+    "at": 0.4,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -20
+   },
+   {
+    "at": 0.5,
+    "src": "assets/sfx/msg.wav",
+    "gain": -19
+   },
+   {
+    "at": 1.3,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -18
+   },
+   {
+    "at": 1.8,
+    "src": "assets/sfx/thud.wav",
+    "gain": -17
+   },
+   {
+    "at": 2.6,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 3.2,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 3.8,
+    "src": "assets/sfx/tap.wav",
+    "gain": -17
+   },
+   {
+    "at": 5.4,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -16
+   },
+   {
+    "at": 5.8,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -16
+   },
+   {
+    "at": 6.2,
+    "src": "assets/sfx/pop-6.wav",
+    "gain": -16
+   },
+   {
+    "at": 7.5,
+    "src": "assets/sfx/whoosh-long.wav",
+    "gain": -20
+   },
+   {
+    "at": 8.5,
+    "src": "assets/sfx/thud.wav",
+    "gain": -13
+   },
+   {
+    "at": 8.6,
+    "src": "assets/sfx/pay-ok.wav",
+    "gain": -15
+   },
+   {
+    "at": 9.6,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -18
+   },
+   {
+    "at": 10.0,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.2,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.2,
+    "src": "assets/sfx/pop-9.wav",
+    "gain": -17
+   },
+   {
+    "at": 10.3,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.4,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.5,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.6,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.7,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.8,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 10.9,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 11.0,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 11.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -22
+   },
+   {
+    "at": 12.8,
+    "src": "assets/sfx/whoosh-rise.wav",
+    "gain": -18
+   },
+   {
+    "at": 13.1,
+    "src": "assets/sfx/msg.wav",
+    "gain": -16
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "revo",
+   "at": 0,
+   "dur": 17.0,
+   "duration": 17.0,
+   "t": {
+    "noel": 0.4,
+    "choisis": 1.8,
+    "clubs": [
+     2.6,
+     3.2,
+     3.8
+    ],
+    "ajoute": 4.8,
+    "adds": [
+     5.4,
+     5.8,
+     6.2
+    ],
+    "quat": 7.2,
+    "offert": 8.5,
+    "slide": 9.6,
+    "price": 10.2,
+    "end": 12.8,
+    "joyeux": 13.8
+   }
+  }
+ ]
+}
