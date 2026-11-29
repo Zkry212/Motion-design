@@ -1,0 +1,46 @@
+{
+ "name": "elite-vestiaire",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 19.5,
+ "bg": "#05070b",
+ "bgCss": "#05070b",
+ "glow": false,
+ "grain": true,
+ "script": [
+  "vest.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -12,
+  "duck": true,
+  "sfx": []
+ },
+ "scenes": [
+  {
+   "type": "vest",
+   "at": 0,
+   "dur": 19.5,
+   "duration": 19.5,
+   "t": {
+    "open": 0.7,
+    "d0": 1.6,
+    "d1": 3.5,
+    "d2": 5.3,
+    "d3": 6.9,
+    "d4": 7.55,
+    "d5": 8.2,
+    "tous": 9.1,
+    "pull": 10.6,
+    "trois": 11.3,
+    "offert": 13.3,
+    "d6": 13.2,
+    "dive": 14.8,
+    "bio": 17.2
+   }
+  }
+ ]
+}

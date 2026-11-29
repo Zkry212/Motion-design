@@ -1,0 +1,8 @@
+Veille de match. <break time="0.5s" />
+Le Real. <break time="1.2s" />
+Le Barça. <break time="1.0s" />
+Paris. <break time="0.9s" />
+Arsenal. L'Inter. La Juve. <break time="0.3s" />
+Tous à dix-neuf quatre-vingt-dix-neuf. <break time="0.6s" />
+Pour trois achetés… <break time="1.0s" /> le quatrième est offert.
+<break time="0.8s" /> Élite Maillot. <break time="0.3s" /> Lien en bio.
