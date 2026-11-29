@@ -3,12 +3,13 @@
  "width": 1080,
  "height": 1920,
  "fps": 30,
- "duration": 18.0,
+ "duration": 19.6,
  "bg": "#030304",
  "bgCss": "#030304",
  "glow": false,
  "grain": true,
  "script": [
+  "eumap.js",
   "qrev.js"
  ],
  "audio": {
@@ -29,157 +30,172 @@
     "gain": -20
    },
    {
-    "at": 0.45,
-    "src": "assets/sfx/msg.wav",
-    "gain": -19
+    "at": 0.85,
+    "src": "assets/sfx/whoosh-short.wav",
+    "gain": -20
    },
    {
-    "at": 1.1,
+    "at": 1.45,
+    "src": "assets/sfx/pop-4.wav",
+    "gain": -18
+   },
+   {
+    "at": 1.65,
+    "src": "assets/sfx/whoosh-med.wav",
+    "gain": -21
+   },
+   {
+    "at": 2.5,
     "src": "assets/sfx/whoosh-short.wav",
     "gain": -18
    },
    {
-    "at": 1.8,
+    "at": 2.6,
+    "src": "assets/sfx/msg.wav",
+    "gain": -18
+   },
+   {
+    "at": 3.2,
     "src": "assets/sfx/thud.wav",
     "gain": -17
    },
    {
-    "at": 2.2,
+    "at": 3.6,
     "src": "assets/sfx/msg.wav",
     "gain": -16
    },
    {
-    "at": 2.6,
+    "at": 4.0,
     "src": "assets/sfx/pop-6.wav",
     "gain": -16
    },
    {
-    "at": 4.3,
+    "at": 5.7,
     "src": "assets/sfx/whoosh-short.wav",
     "gain": -19
    },
    {
-    "at": 4.7,
+    "at": 6.1,
     "src": "assets/sfx/pop-5.wav",
     "gain": -16
    },
    {
-    "at": 4.7,
+    "at": 6.1,
     "src": "assets/sfx/key.wav",
     "gain": -23
    },
    {
-    "at": 4.8,
+    "at": 6.2,
     "src": "assets/sfx/key.wav",
     "gain": -23
    },
    {
-    "at": 4.9,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.0,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.1,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.2,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.3,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.4,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.5,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.6,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.7,
-    "src": "assets/sfx/key.wav",
-    "gain": -23
-   },
-   {
-    "at": 5.8,
+    "at": 6.3,
     "src": "assets/sfx/key.wav",
     "gain": -23
    },
    {
     "at": 6.4,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 6.5,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 6.6,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 6.7,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 6.8,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 6.9,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 7.0,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 7.1,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 7.2,
+    "src": "assets/sfx/key.wav",
+    "gain": -23
+   },
+   {
+    "at": 7.8,
     "src": "assets/sfx/whoosh-long.wav",
     "gain": -20
    },
    {
-    "at": 7.2,
+    "at": 8.6,
     "src": "assets/sfx/thud.wav",
     "gain": -14
    },
    {
-    "at": 7.3,
+    "at": 8.7,
     "src": "assets/sfx/pay-ok.wav",
     "gain": -16
    },
    {
-    "at": 8.6,
+    "at": 10.0,
     "src": "assets/sfx/whoosh-med.wav",
     "gain": -18
    },
    {
-    "at": 9.4,
+    "at": 10.8,
     "src": "assets/sfx/pop-2.wav",
     "gain": -20
    },
    {
-    "at": 9.75,
+    "at": 11.15,
     "src": "assets/sfx/pop-3.wav",
     "gain": -20
    },
    {
-    "at": 10.1,
+    "at": 11.5,
     "src": "assets/sfx/pop-4.wav",
     "gain": -20
    },
    {
-    "at": 10.45,
+    "at": 11.85,
     "src": "assets/sfx/pop-5.wav",
     "gain": -20
    },
    {
-    "at": 10.8,
+    "at": 12.2,
     "src": "assets/sfx/pop-6.wav",
     "gain": -20
    },
    {
-    "at": 13.4,
+    "at": 14.8,
     "src": "assets/sfx/whoosh-rise.wav",
     "gain": -18
    },
    {
-    "at": 13.7,
+    "at": 15.1,
     "src": "assets/sfx/msg.wav",
     "gain": -16
    },
    {
-    "at": 15.5,
+    "at": 16.9,
     "src": "assets/sfx/pop-8.wav",
     "gain": -18
    }
@@ -189,16 +205,17 @@
   {
    "type": "qrev",
    "at": 0,
-   "dur": 18.0,
-   "duration": 18.0,
+   "dur": 19.6,
+   "duration": 19.6,
    "t": {
-    "phone": 1.6,
-    "encaisse": 2.4,
-    "facture": 4.4,
-    "card": 6.4,
-    "pilote": 9.2,
-    "end": 13.4,
-    "tag": 14.4
+    "map": 1.15,
+    "phone": 3.0,
+    "encaisse": 3.8,
+    "facture": 5.8,
+    "card": 7.8,
+    "pilote": 10.6,
+    "end": 14.8,
+    "tag": 15.8
    }
   }
  ]

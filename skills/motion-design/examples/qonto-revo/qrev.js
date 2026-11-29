@@ -41,11 +41,43 @@
     const CTA = el(R, 'r-abs', { left: '50%', top: '1440px', padding: '24px 46px', borderRadius: '18px', background: '#fff', color: '#1D1D1B', fontSize: '40px', fontWeight: 600, zIndex: 52, whiteSpace: 'nowrap' }, 'Ouvrir un compte');
     F.push(t => {
       const sk = prog(t, .05, .7, io); STREAK.style.display = sk > 0 && sk < 1 ? '' : 'none'; STREAK.style.top = '1180px'; STREAK.style.transform = `translateX(${lerp(-900, 900, sk)}px) rotate(-14deg)`; STREAK.style.opacity = Math.sin(sk * Math.PI);
-      const open = prog(t, .3, .9, oq), col = prog(t, T.phone - .5, .45, k => k * k), endR = prog(t, T.end, .9, oq);
-      const rv = t < T.phone ? open * (1 - col) : endR; RAYS.style.display = rv > .01 ? '' : 'none'; RAYS.style.opacity = rv; RAYS.style.transform = `scale(${t < T.phone ? lerp(.3, 1.15, open) * (1 - col * .95) : lerp(.3, 1.15, endR)}) rotate(${t * 6}deg)`;
-      const lk = t < T.phone ? Math.min(prog(t, .45, .6, oq), 1 - col) : prog(t, T.end + .3, .7, oq); LOGO_E.style.display = lk > .01 ? '' : 'none'; LOGO_E.style.opacity = lk; LOGO_E.style.transform = `scale(${lerp(.85, 1, lk)})`; LOGO_E.style.filter = lk < 1 ? `blur(${(1 - lk) * 10}px)` : 'none';
+      const open = prog(t, .3, .9, oq), col = prog(t, T.map - .45, .45, k => k * k), endR = prog(t, T.end, .9, oq);
+      const rv = t < T.map ? open * (1 - col) : endR; RAYS.style.display = rv > .01 ? '' : 'none'; RAYS.style.opacity = rv; RAYS.style.transform = `scale(${t < T.map ? lerp(.3, 1.15, open) * (1 - col * .95) : lerp(.3, 1.15, endR)}) rotate(${t * 6}deg)`;
+      const lk = t < T.map ? Math.min(prog(t, .45, .6, oq), 1 - col) : prog(t, T.end + .3, .7, oq); LOGO_E.style.display = lk > .01 ? '' : 'none'; LOGO_E.style.opacity = lk; LOGO_E.style.transform = `scale(${lerp(.85, 1, lk)})`; LOGO_E.style.filter = lk < 1 ? `blur(${(1 - lk) * 10}px)` : 'none';
       const tg = prog(t, T.tag, .6, oq); TAG.textContent = 'La banque pro qui connecte tous vos chiffres.'; TAG.style.display = tg > .01 ? '' : 'none'; TAG.style.opacity = tg; TAG.style.transform = `translateY(${(1 - tg) * 20}px)`;
       const uk = prog(t, T.tag + 1.1, .45, bk); CTA.style.display = uk > 0 ? '' : 'none'; CTA.style.transform = `translateX(-50%) scale(${uk})`; });
+
+    // ---- dotted Europe map: the collapsing light point becomes Berlin, a payment flies along an arc to Paris
+    const MW = 1400, MH = 1600, BER = [1035, 502], PAR = [566, 743], CTL = [860, 470];
+    const MAP = el(R, 'r-abs', { left: '0', top: '0', width: MW + 'px', height: MH + 'px', zIndex: 15 });
+    const CV = document.createElement('canvas'); CV.width = MW; CV.height = MH; MAP.appendChild(CV);
+    { const g = CV.getContext('2d'), d = window.QEU; for (let i = 0; i < d.length; i += 2) { const x = d[i], y = d[i + 1], r = Math.hypot(x - 800, y - 620), a = Math.max(0, 1 - r / 640);
+        g.fillStyle = `rgba(${200 + 40 * a | 0},${205 + 40 * a | 0},${225 + 30 * a | 0},${(.04 + .72 * a).toFixed(3)})`; g.beginPath(); g.arc(x, y, 2.6, 0, 7); g.fill(); } }
+    const SVGNS = 'http://www.w3.org/2000/svg', ARC = document.createElementNS(SVGNS, 'svg'); ARC.setAttribute('viewBox', `0 0 ${MW} ${MH}`); Object.assign(ARC.style, { position: 'absolute', inset: '0', width: MW + 'px', height: MH + 'px', overflow: 'visible' }); MAP.appendChild(ARC);
+    const AD = `M${BER} Q${CTL} ${PAR}`;
+    ARC.innerHTML = `<path d="${AD}" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="8" filter="blur(6px)" id="qa0"/><path d="${AD}" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" id="qa1"/>`;
+    const A0 = ARC.querySelector('#qa0'), A1 = ARC.querySelector('#qa1'), AL = A1.getTotalLength(); [A0, A1].forEach(a => { a.style.strokeDasharray = AL; });
+    const city = (xy, name, sub) => { const c = el(MAP, 'r-abs', { left: xy[0] + 'px', top: xy[1] + 'px' });
+      c.innerHTML = `<div class="dt" style="position:absolute;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 0 18px #fff,0 0 50px rgba(255,255,255,.6)"></div><div class="rg" style="position:absolute;left:-40px;top:-40px;width:80px;height:80px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)"></div><div class="lb" style="position:absolute;left:-70px;top:-112px;white-space:nowrap;font-size:40px;font-weight:700">${name}<div style="font-size:28px;font-weight:500;opacity:.7">${sub}</div></div>`;
+      return { c, dt: c.querySelector('.dt'), rg: c.querySelector('.rg'), lb: c.querySelector('.lb') }; };
+    const CB = city(BER, 'Studio Lumen', 'Berlin'), CP = city(PAR, 'Vous', 'Paris'); CB.lb.style.left = '-230px';
+    const MP = el(MAP, 'r-pill', { fontSize: '40px', padding: '14px 28px' }, '2 000,00 €');
+    const qpt = k => [(1 - k) ** 2 * BER[0] + 2 * (1 - k) * k * CTL[0] + k * k * PAR[0], (1 - k) ** 2 * BER[1] + 2 * (1 - k) * k * CTL[1] + k * k * PAR[1]];
+    F.push(t => { const M = T.map, P = T.phone;
+      const vis = t > M - .25 && t < P + .2; MAP.style.display = vis ? '' : 'none'; if (!vis) return;
+      const fin = prog(t, M - .25, .5, oq), fly = prog(t, M + .4, .9, io), out = prog(t, P - .42, .5, io);
+      const f = qpt(fly * .7); const fx = lerp(BER[0], f[0], 1), fy = lerp(BER[1], f[1], 1);
+      const sc = lerp(1.35, 1.0, fin) * lerp(1, 1.12, fly) * lerp(1, .55, out), tilt = lerp(38, 24, fin) + out * 46, rz = lerp(-8, -3, fin) + fly * 4;
+      MAP.style.transformOrigin = `${fx}px ${fy}px`;
+      MAP.style.transform = `translate(${540 - fx}px, ${(lerp(960, 900, fin) + out * 140) - fy}px) perspective(1700px) rotateX(${tilt}deg) rotateZ(${rz}deg) scale(${sc})`;
+      MAP.style.opacity = fin * (1 - out); MAP.style.filter = out > 0 ? `blur(${out * 8}px)` : 'none';
+      CV.style.opacity = .35 + .65 * prog(t, M - .1, .7, oq);
+      const bl = prog(t, M + .15, .4, oq); CB.lb.style.opacity = bl; CB.lb.style.transform = `translateY(${(1 - bl) * 14}px)`;
+      [[CB, M - .05], [CP, M + 1.2]].forEach(([c, t0]) => { const k = prog(t, t0, .4, bk), r = ((t - t0) % 1.1) / 1.1; c.dt.style.transform = `scale(${clamp(k)})`; c.rg.style.opacity = t > t0 ? (1 - r) * .8 : 0; c.rg.style.transform = `scale(${.3 + r * 1.2})`; });
+      const pl = prog(t, M + 1.2, .35, oq); CP.lb.style.opacity = pl; CP.lb.style.transform = `translateY(${(1 - pl) * 14}px)`;
+      const dk = prog(t, M + .4, .9, io); [A0, A1].forEach(a => { a.style.strokeDashoffset = AL * (1 - dk); }); ARC.style.opacity = 1 - prog(t, M + 1.65, .3);
+      const pk = prog(t, M + .3, .35, bk), pp = qpt(dk); MP.style.display = pk > 0 ? '' : 'none'; MP.style.left = (pp[0] + 26) + 'px'; MP.style.top = (pp[1] - 30) + 'px';
+      MP.style.transform = `scale(${clamp(pk) * (1 + .15 * prog(t, M + 1.25, .25, bk) - .15 * prog(t, M + 1.5, .3))})`; });
 
     // ---- the phone
     const PH = el(R, 'r-phone', { left: '280px', top: '520px', zIndex: 20 }), SCR = el(PH, 'r-screen');
