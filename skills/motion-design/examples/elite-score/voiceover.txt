@@ -1,0 +1,9 @@
+Coup d'envoi. <break time="1.0s" />
+Le Real. <break time="0.3s" /> Un, zéro. <break time="1.0s" />
+Le Barça. <break time="0.3s" /> Deux, zéro. <break time="1.0s" />
+Paris. <break time="0.3s" /> Trois, zéro. <break time="0.8s" />
+Trois maillots, <break time="0.2s" /> dix-neuf quatre-vingt-dix-neuf pièce. <break time="0.6s" />
+Quatre-vingt-dixième minute… <break time="0.4s" /> temps additionnel. <break time="0.8s" />
+Le quatrième… <break time="0.5s" /> offert. <break time="1.0s" />
+Score final : <break time="0.2s" /> trois achetés, un offert. <break time="0.8s" />
+Élite Maillot. <break time="0.3s" /> Lien en bio.

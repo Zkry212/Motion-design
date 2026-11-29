@@ -1,0 +1,42 @@
+{
+ "name": "elite-score",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 21.5,
+ "bg": "#eceef5",
+ "bgCss": "#eceef5",
+ "glow": false,
+ "grain": false,
+ "script": [
+  "score.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -12,
+  "duck": true,
+  "sfx": []
+ },
+ "scenes": [
+  {
+   "type": "score",
+   "at": 0,
+   "dur": 21.5,
+   "duration": 21.5,
+   "t": {
+    "kick": 0.9,
+    "g1": 2.6,
+    "g2": 4.9,
+    "g3": 7.2,
+    "tous": 9.4,
+    "added": 11.4,
+    "offert": 13.8,
+    "final": 15.9,
+    "end": 17.8,
+    "bio": 19.8
+   }
+  }
+ ]
+}
