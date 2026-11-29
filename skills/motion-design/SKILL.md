@@ -27,8 +27,6 @@ A spec (`spec.json`) describes the scenes on a timeline; the engine renders it f
 
 ## House style (this user's brief, applies to every new video)
 
-**New universe for EVERY video (user rule, overrides the Trois Coups look):** each new ad gets its own world — setting, palette, lighting, music (e.g. night locker room, stadium tunnel, street, retro VHS…). Never reuse the previous video's background/look. Keep the motion grammar: one continuous shot, an anchor element that turns into the next, blur-in captions, soft music, no SFX unless asked.
-
 **Default style for EVERY video, without exception: Trois Coups** (unless the user explicitly names another style). Every new video starts from the reference videos the user sent at the start (zensu.visuals ChatGPT / Claude promos,
 Trois Coups iPhone ad and the others): app UI fragments as thick 3D slabs on a dark stage with big blurred glow
 "flames", Liquid Glass (`examples/meuda-smsa/liquidglass.js`), a cursor that taps, shared-element transitions (the

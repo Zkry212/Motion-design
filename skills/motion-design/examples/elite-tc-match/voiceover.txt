@@ -1,0 +1,10 @@
+Samedi, vingt heures quarante-cinq. <break time="0.6s" />
+Le match commence. <break time="0.8s" />
+Et lui… <break time="0.5s" /> pas de maillot. <break time="0.8s" />
+Il tape Élite Maillot. <break time="0.6s" />
+Le site s'ouvre. <break time="0.9s" />
+Il choisit. <break time="1.0s" />
+Trois achetés, <break time="0.4s" /> le quatrième offert. <break time="0.6s" />
+Il paie. <break time="0.3s" /> C'est fait. <break time="0.8s" />
+Livré avant le prochain match. <break time="0.8s" />
+Élite Maillot. <break time="0.3s" /> Lien en bio.
