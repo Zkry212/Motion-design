@@ -1,0 +1,8 @@
+Nouvelle saison. <break time="0.4s" /> Nouveaux maillots.
+Le Real ? <break time="0.3s" /> Dix-neuf quatre-vingt-dix-neuf.
+Le Barça ? <break time="0.3s" /> Pareil.
+Paris ? <break time="0.2s" /> Pareil.
+Arsenal. L'Inter. La Juve. L'OM.
+Le maillot change. <break time="0.3s" /> Le prix, jamais.
+Et pour trois achetés… <break time="0.4s" /> le quatrième est offert.
+Élite Maillot. <break time="0.3s" /> Lien en bio.
