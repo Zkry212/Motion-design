@@ -1,8 +1,8 @@
-Lundi, huit heures douze. <break time="0.6s" />
+Lundi, treize heures trente-six. <break time="0.6s" />
 Tu es en retard. <break time="0.8s" />
-Un accident… <break time="0.3s" /> devant toi. <break time="0.8s" />
+Un bouchon… <break time="0.3s" /> devant toi. <break time="0.8s" />
 Waze le voit avant toi. <break time="0.8s" />
 Douze minutes gagnées. <break time="0.8s" />
-Bouchons, accidents… <break time="0.3s" /> en temps réel. <break time="0.8s" />
+Ralentisseurs, bouchons… <break time="0.3s" /> en temps réel. <break time="0.8s" />
 À l'heure. <break time="0.3s" /> Pour une fois. <break time="0.8s" />
 Waze. <break time="0.3s" /> Conduis malin.
