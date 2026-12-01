@@ -1,0 +1,40 @@
+{
+ "name": "waze-retard",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 21.0,
+ "bg": "#eceff4",
+ "bgCss": "#eceff4",
+ "glow": false,
+ "grain": false,
+ "script": [
+  "waze.js"
+ ],
+ "audio": {
+  "voice": "assets/voice.mp3",
+  "voiceAt": 0,
+  "music": "assets/music.wav",
+  "musicGain": -12,
+  "duck": true,
+  "sfx": []
+ },
+ "scenes": [
+  {
+   "type": "waze",
+   "at": 0,
+   "dur": 21.0,
+   "duration": 21.0,
+   "t": {
+    "open": 0.5,
+    "late": 2.3,
+    "jam": 4.0,
+    "found": 6.4,
+    "go": 8.2,
+    "wide": 11.2,
+    "arrive": 14.2,
+    "end": 16.4
+   }
+  }
+ ]
+}

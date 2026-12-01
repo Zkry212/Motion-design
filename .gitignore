@@ -66,3 +66,5 @@ skills/motion-design/examples/elite-tc-match/output/*
 !skills/motion-design/examples/elite-tc-match/output/elite-tc-match.mp4
 skills/motion-design/examples/elite-score/output/*
 !skills/motion-design/examples/elite-score/output/elite-score.mp4
+skills/motion-design/examples/waze-retard/output/*
+!skills/motion-design/examples/waze-retard/output/waze-retard.mp4
